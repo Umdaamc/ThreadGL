@@ -1,4 +1,4 @@
-package com.threadgl.threadGL;
+package com.threadgl;
 
 import net.fabricmc.api.ClientModInitializer;
 
