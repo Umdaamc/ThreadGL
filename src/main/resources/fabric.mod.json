@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "threadgl",
+  "version": "1.4.0",
+  "name": "threadGL",
+  "description": "Hot 20 boost - 1.21.1",
+  "authors": ["Usman"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.threadgl.threadGL"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1"
+  }
+}
